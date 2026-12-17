@@ -385,7 +385,7 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
           )}
           {canPay && (
             <Link
-              href={`${payment?.method === "card" ? "/checkout/card" : "/checkout"}?ref=${encodeURIComponent(checkout.reference)}`}
+              href={`/checkout?ref=${encodeURIComponent(checkout.reference)}`}
               className="mt-3 block rounded-full bg-brand py-2.5 text-center font-semibold text-white hover:bg-brand-dark"
             >
               {checkout.paymentStatus === "failed" || paymentNeedsAction ? "Complete payment" : "Pay now"}

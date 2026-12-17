@@ -119,19 +119,15 @@ export default function CheckoutForm() {
     async (target: Checkout, method: HostedPaymentMethod = "card") => {
       setPaymentError(null);
 
-      // Card payments have their own page where the customer enters the card
-      // number, expiry and CVV. Only Mobile Money leaves for Flutterwave.
-      if (method === "card") {
-        router.push(`/checkout/card?ref=${encodeURIComponent(target.reference)}`);
-        return;
-      }
-
       setStartingPayment(true);
 
       try {
         // The API creates a Flutterwave hosted checkout and returns its URL.
-        // The Mobile Money PIN stays on Flutterwave.
-        const result = await paymentsApi.hostedMobileMoney(target.reference);
+        // Card details and the Mobile Money PIN stay on Flutterwave.
+        const result =
+          method === "card"
+            ? await paymentsApi.hostedCard(target.reference)
+            : await paymentsApi.hostedMobileMoney(target.reference);
         setCheckout(target);
         setPayment(result.payment);
 
@@ -199,7 +195,7 @@ export default function CheckoutForm() {
         setStartingPayment(false);
       }
     },
-    [goToOrders, router],
+    [goToOrders],
   );
 
   // Returning from Flutterwave (paid=1) or from a "Pay now" link reopens this
@@ -720,7 +716,7 @@ export default function CheckoutForm() {
         </p>
         <p className="mt-2 flex items-start gap-1.5 text-[11px] text-muted">
           <LockIcon className="mt-0.5 size-3.5 shrink-0 text-green-700" />
-          <span>On the next step you can pay by card on our secure card form, or with Mobile Money through Flutterwave. GadgetBazar never stores your full card number or PIN.</span>
+          <span>On the next step you can pay by card or with Mobile Money on Flutterwave&apos;s secure page. GadgetBazar never sees or stores your full card number or PIN.</span>
         </p>
         {promoCode.trim() && (
           <p className="mt-3 rounded-lg bg-green-50 p-2 text-[11px] text-green-800">

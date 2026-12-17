@@ -35,10 +35,10 @@ const METHOD_COPY: Record<
 > = {
   card: {
     title: "Pay by card",
-    subtitle: "Enter your card number, expiry date and CVV",
+    subtitle: "Continue to Flutterwave's secure card page",
     bullets: [
       "Use a debit or credit card. Your bank may ask for a 3-D Secure check.",
-      "You'll enter your card details on our secure card page. GadgetBazar never stores your full card number or CVV.",
+      "You'll enter your card number, expiry date and CVV on Flutterwave's secure page. GadgetBazar never sees or stores your full card number or CVV.",
       "You'll be brought back to your order once the payment is complete.",
     ],
   },
@@ -100,9 +100,9 @@ export default function CheckoutPaymentMethod({
               </span>
               <h2 className="mt-3 text-xl font-bold tracking-tight">Pay securely with Flutterwave</h2>
               <p className="mt-1 max-w-md text-xs leading-relaxed text-muted">
-                Your order is reserved. Choose card or Mobile Money below. Card payments open
-                our secure card form; Mobile Money continues on Flutterwave&apos;s secure page.
-                We&apos;ll confirm it automatically when you return.
+                Your order is reserved. Choose card or Mobile Money below. Both continue on
+                Flutterwave&apos;s secure payment page. We&apos;ll confirm your payment automatically
+                when you return.
               </p>
             </div>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-3 py-1.5 text-[10px] font-semibold text-ink shadow-sm">
@@ -223,9 +223,7 @@ export default function CheckoutPaymentMethod({
             <p className="flex items-start gap-2 text-[10px] leading-relaxed text-muted">
               <LockIcon className="mt-0.5 size-3.5 shrink-0 text-green-700" />
               <span>
-                {selectedIsMobile
-                  ? "You are leaving GadgetBazar for Flutterwave's secure payment page."
-                  : "Your card details are entered on the next secure step and sent straight to Flutterwave."}
+                You are leaving GadgetBazar for Flutterwave&apos;s secure payment page.
               </span>
             </p>
             <button
