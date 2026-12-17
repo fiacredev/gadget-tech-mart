@@ -18,7 +18,7 @@ import {
   queryLocalShops,
 } from "./catalogue";
 
-const DEFAULT_API_URL = "http://localhost:5000/api";
+const DEFAULT_API_URL = "https://gadget-tech-mart-backend.onrender.com/api";
 
 // The public storefront falls back to the curated electronics catalogue when
 // the configured API is offline or still serves the legacy shoe catalogue.
