@@ -43,7 +43,7 @@ function SectionSkeleton({ cards = 4 }: { cards?: number }) {
 
 async function FeaturedHero() {
   const { products } = await getProducts({ sort: "popular", limit: 12 });
-  const lead = products.find((product) => product.id === "gb-techfit-pro") ?? products[0];
+  const lead = products[0];
   const ordered = lead ? [lead, ...products.filter((product) => product.id !== lead.id)] : products;
   const gadgets = ordered.slice(0, 5).map((product) => ({
     id: product.id,
