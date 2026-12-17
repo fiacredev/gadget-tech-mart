@@ -4,13 +4,15 @@ import type { NextConfig } from "next";
 // directly: it calls /backend-api/* on the storefront, and Next proxies the
 // request. That keeps the httpOnly session cookie first-party, which is what
 // Safari and incognito windows require (they block third-party cookies).
+// Default to the hosted Render API so production deployments without env vars
+// still proxy correctly instead of rewriting to localhost (which Vercel rejects
+// as a private hostname). Local development overrides this via .env.local.
+const DEFAULT_API_URL = "https://gadget-tech-mart-backend.onrender.com/api";
 const apiUrl = (
-  process.env.BACKEND_API_URL ??
-  process.env.NEXT_PUBLIC_API_URL ??
-  "http://localhost:5000/api"
-)
-  .trim()
-  .replace(/\/+$/, "");
+  (process.env.BACKEND_API_URL ?? "").trim() ||
+  (process.env.NEXT_PUBLIC_API_URL ?? "").trim() ||
+  DEFAULT_API_URL
+).replace(/\/+$/, "");
 const apiIsAbsolute = /^https?:\/\//i.test(apiUrl);
 
 const nextConfig: NextConfig = {

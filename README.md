@@ -29,7 +29,7 @@ BACKEND_API_URL=http://localhost:5000/api
 NEXT_PUBLIC_ADMIN_EMAILS="seller:owner@gadgetbazar.test"
 ```
 
-Browser API calls go through the storefront's own origin (`/backend-api/*`), which Next proxies to the Express API. `next.config.ts` reads `BACKEND_API_URL` (server-only) or `NEXT_PUBLIC_API_URL`, both defaulting to `http://localhost:5000/api`.
+Browser API calls go through the storefront's own origin (`/backend-api/*`), which Next proxies to the Express API. `next.config.ts` reads `BACKEND_API_URL` (server-only) or `NEXT_PUBLIC_API_URL`, defaulting to the hosted API at `https://gadget-tech-mart-backend.onrender.com/api` when both are unset. Local development points them at `http://localhost:5000/api` via `.env.local`.
 
 Proxying keeps the `httpOnly` session cookie **first-party**. Calling the API domain directly makes it a third-party cookie, which Safari and incognito windows block — login would appear to succeed while every follow-up request returned 401. The API allows the storefront origin through `CLIENT_URL` (`http://localhost:3000` locally). Local cookie settings are `COOKIE_SAMESITE=lax` and `COOKIE_SECURE=false`.
 
