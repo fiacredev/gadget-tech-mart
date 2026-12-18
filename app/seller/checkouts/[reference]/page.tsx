@@ -123,7 +123,7 @@ function SellerCheckoutDetail({ params }: { params: Promise<{ reference: string 
           <p className="mt-3 rounded-xl bg-surface p-3 text-[11px] text-muted">
             {checkout.fulfilment === "delivery"
               ? `This order is delivered to the customer once. The delivery fee (${checkout.deliveryFee ? money(checkout.deliveryFee) : "free"}) is charged once for the checkout.`
-              : "The customer collects this order directly from GadgetBazar."}
+              : "The customer collects this order directly from Devicetechmart."}
           </p>
 
           <p className="mt-2 rounded-xl bg-surface p-3 text-[11px] text-muted">
@@ -194,7 +194,7 @@ function SellerCheckoutDetail({ params }: { params: Promise<{ reference: string 
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
                       <p className="font-semibold">
-                        {order.seller?.name ?? "GadgetBazar"}
+                        {order.seller?.name ?? "Devicetechmart"}
                         {order.seller?.doorNumber ? <span className="ml-2 font-normal text-muted">Store {order.seller.doorNumber}</span> : null}
                       </p>
                       <p className="mt-1 text-[11px] text-muted">Order {order.orderNumber} · {money(order.total + delivery)}</p>

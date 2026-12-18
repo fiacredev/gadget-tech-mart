@@ -12,7 +12,7 @@ import type { Role, Session } from "./api";
 type AdminEntry = { role: Role | null; email: string };
 
 const configured = (process.env.NEXT_PUBLIC_ADMIN_EMAILS ?? "").trim();
-const developmentDefault = process.env.NODE_ENV !== "production" ? "seller:owner@gadgetbazar.test" : "";
+const developmentDefault = process.env.NODE_ENV !== "production" ? "seller:owner@devicetechmart.test" : "";
 
 function parseEntry(value: string): AdminEntry | null {
   const trimmed = value.trim();

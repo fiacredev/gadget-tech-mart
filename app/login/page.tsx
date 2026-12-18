@@ -79,7 +79,7 @@ function LoginForm() {
         {role === "seller" ? (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3 text-xs">
             <div>
-              <p className="font-bold">GadgetBazar store owner</p>
+              <p className="font-bold">Devicetechmart store owner</p>
               <p className="mt-0.5 text-[11px] text-muted">Manage the storefront, products and orders.</p>
             </div>
             <button type="button" onClick={() => switchRole("customer")} className="font-semibold text-brand underline">
@@ -122,7 +122,7 @@ function LoginForm() {
               </div>
               <label className="flex items-start gap-3 rounded-lg bg-surface p-4 text-[11px] text-muted">
                 <input type="checkbox" name="marketingConsent" className="mt-0.5" />
-                <span>Send me GadgetBazar news and offers. Optional — you can change this later in your account.</span>
+                <span>Send me Devicetechmart news and offers. Optional — you can change this later in your account.</span>
               </label>
             </>
           )}
@@ -144,7 +144,7 @@ function LoginForm() {
         {role === "customer" ? (
           <>
             <p className="text-center text-[11px] text-muted">
-              {mode === "login" ? "New to GadgetBazar? " : "Already have an account? "}
+              {mode === "login" ? "New to Devicetechmart? " : "Already have an account? "}
               <button type="button" onClick={() => setMode(mode === "login" ? "register" : "login")} className="font-semibold text-brand underline">
                 {mode === "login" ? "Create an account" : "Sign in"}
               </button>
@@ -160,11 +160,11 @@ function LoginForm() {
       </form>
 
       <aside className="h-fit rounded-2xl bg-surface p-6 text-xs">
-        <h2 className="font-bold">{role === "seller" ? "GadgetBazar store dashboard" : "Shop GadgetBazar"}</h2>
+        <h2 className="font-bold">{role === "seller" ? "Devicetechmart store dashboard" : "Shop Devicetechmart"}</h2>
         <p className="mt-2 leading-relaxed text-muted">
           {role === "seller"
-            ? "Manage the single GadgetBazar storefront: list gadgets, update option stock and move customer orders from pending to completed."
-            : "Save your cart, place orders with GadgetBazar and follow your order from your account."}
+            ? "Manage the single Devicetechmart storefront: list gadgets, update option stock and move customer orders from pending to completed."
+            : "Save your cart, place orders with Devicetechmart and follow your order from your account."}
         </p>
         <ul className="mt-4 space-y-2 text-muted">
           {(role === "seller"
@@ -182,8 +182,8 @@ function LoginForm() {
 export default function LoginPage() {
   return (
     <main className="wrapper py-10 md:py-14">
-      <h1 className="text-3xl font-bold tracking-tight">Your GadgetBazar account</h1>
-      <p className="mt-2 text-xs text-muted">Sign in to check out, track orders, or manage the GadgetBazar store.</p>
+      <h1 className="text-3xl font-bold tracking-tight">Your Devicetechmart account</h1>
+      <p className="mt-2 text-xs text-muted">Sign in to check out, track orders, or manage the Devicetechmart store.</p>
       <Suspense fallback={<p className="py-16 text-sm text-muted">Loading…</p>}>
         <LoginForm />
       </Suspense>

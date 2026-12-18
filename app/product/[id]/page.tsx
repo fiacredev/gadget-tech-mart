@@ -7,7 +7,7 @@ import AddToCart from "../../components/AddToCart";
 import ProductGrid from "../../components/ProductGrid";
 import { getProduct, getProducts, money } from "../../lib/api";
 
-export const metadata: Metadata = { title: "Product | GadgetBazar" };
+export const metadata: Metadata = { title: "Product | Devicetechmart" };
 
 function ProductSkeleton() {
   return (
@@ -52,7 +52,7 @@ async function ProductDetail({ params }: { params: Promise<{ id: string }> }) {
             <span className="grid size-7 place-items-center rounded-full bg-brand px-2 text-[10px] font-bold text-white">
               {shop?.doorNumber || "G-01"}
             </span>
-            <span className="font-bold">{shop?.name ?? "GadgetBazar"}</span>
+            <span className="font-bold">{shop?.name ?? "Devicetechmart"}</span>
             <span className="text-muted">Pickup available</span>
           </div>
           <p className="mt-6 max-w-md text-[13px] leading-relaxed text-muted">{product.description}</p>
@@ -64,7 +64,7 @@ async function ProductDetail({ params }: { params: Promise<{ id: string }> }) {
 
       {more.length > 0 && (
         <section className="mt-16">
-          <h2 className="mb-6 text-lg font-extrabold tracking-tight">More from {shop?.name ?? "GadgetBazar"}</h2>
+          <h2 className="mb-6 text-lg font-extrabold tracking-tight">More from {shop?.name ?? "Devicetechmart"}</h2>
           <ProductGrid products={more} />
         </section>
       )}

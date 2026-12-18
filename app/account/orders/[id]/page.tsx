@@ -169,7 +169,7 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
             <p className="text-muted">{legacyOrder.contact.phone}</p>
             {legacyOrder.contact.email && <p className="text-muted">{legacyOrder.contact.email}</p>}
             <h2 className="mt-5 text-sm font-bold">Fulfilment</h2>
-            <p className="mt-2">{legacyOrder.fulfilment === "pickup" ? "Pick up from GadgetBazar" : "Delivery"}</p>
+            <p className="mt-2">{legacyOrder.fulfilment === "pickup" ? "Pick up from Devicetechmart" : "Delivery"}</p>
             {legacyOrder.deliveryAddress && (
               <p className="mt-1 text-muted">
                 {legacyOrder.deliveryAddress.line1}, {legacyOrder.deliveryAddress.city}
@@ -182,7 +182,7 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
         <aside className="h-fit space-y-4 rounded-2xl bg-surface p-6 text-xs">
           <div>
             <h2 className="text-sm font-bold">Store</h2>
-            <p className="mt-2">{legacyOrder.seller?.name ?? "GadgetBazar"}</p>
+            <p className="mt-2">{legacyOrder.seller?.name ?? "Devicetechmart"}</p>
             {legacyOrder.seller?.doorNumber && <p className="text-muted">Store {legacyOrder.seller.doorNumber}</p>}
           </div>
           <dl className="space-y-2 border-t border-black/10 pt-4">
@@ -248,8 +248,8 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
           </div>
           <p className="mt-3 rounded-xl bg-surface p-3 text-[11px] text-muted">
             {checkout.fulfilment === "delivery"
-              ? "Your items are collected from GadgetBazar and delivered together for a single delivery fee."
-              : "Your items are free to collect from GadgetBazar at the store number shown below."}
+              ? "Your items are collected from Devicetechmart and delivered together for a single delivery fee."
+              : "Your items are free to collect from Devicetechmart at the store number shown below."}
           </p>
           <div className="mt-4 grid gap-2 text-[11px] sm:grid-cols-3">
             <div className="rounded-lg bg-surface p-3">
@@ -275,7 +275,7 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <h2 className="text-sm font-bold">
-                    {order.seller?.name ?? "GadgetBazar"}
+                    {order.seller?.name ?? "Devicetechmart"}
                     {order.seller?.doorNumber ? <span className="ml-2 font-normal text-muted">Store {order.seller.doorNumber}</span> : null}
                   </h2>
                   <p className="mt-1 text-[11px] text-muted">Order {order.orderNumber}</p>
@@ -318,7 +318,7 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
           <p className="text-muted">{checkout.contact.phone}</p>
           {checkout.contact.email && <p className="text-muted">{checkout.contact.email}</p>}
           <h2 className="mt-5 text-sm font-bold">Fulfilment</h2>
-          <p className="mt-2">{checkout.fulfilment === "pickup" ? "Pick up from GadgetBazar" : "One delivery"}</p>
+          <p className="mt-2">{checkout.fulfilment === "pickup" ? "Pick up from Devicetechmart" : "One delivery"}</p>
           {checkout.deliveryAddress && (
             <p className="mt-1 text-muted">
               {checkout.deliveryAddress.line1}, {checkout.deliveryAddress.city}
@@ -348,9 +348,9 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
           </div>
           <p className="mt-2 text-[11px] leading-relaxed text-muted">
             {paymentNeedsAction
-              ? `This ${isMobileMoney ? "Mobile Money" : "card"} payment still needs your confirmation (for example a mobile prompt or a 3-D Secure check). Complete it to send the order to GadgetBazar.`
+              ? `This ${isMobileMoney ? "Mobile Money" : "card"} payment still needs your confirmation (for example a mobile prompt or a 3-D Secure check). Complete it to send the order to Devicetechmart.`
               : checkout.paymentStatus === "paid"
-                ? `Paid in full with ${provider}. GadgetBazar can prepare your items.`
+                ? `Paid in full with ${provider}. Devicetechmart can prepare your items.`
                 : checkout.paymentStatus === "processing"
                   ? isMobileMoney
                     ? `${provider} is waiting for you to approve the Mobile Money request on your phone. This page will update when it finishes.`
@@ -361,7 +361,7 @@ function OrderDetail({ params }: { params: Promise<{ id: string }> }) {
                       ? `Part of this payment has been refunded to your ${refundTarget}.`
                       : checkout.paymentStatus === "refunded"
                         ? "This payment has been refunded in full."
-                        : "This checkout is not paid yet. Complete payment to send your order to GadgetBazar."}
+                        : "This checkout is not paid yet. Complete payment to send your order to Devicetechmart."}
           </p>
           {methodLabel && <p className="mt-2 text-[11px] text-muted">{methodLabel}</p>}
           {chargedAmount && (

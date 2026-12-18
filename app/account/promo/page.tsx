@@ -48,10 +48,10 @@ function PromoAccount() {
   async function shareCode() {
     if (!promo?.promoCode) return;
     const link = `${window.location.origin}/checkout?promo=${encodeURIComponent(promo.promoCode)}`;
-    const text = `Use my GadgetBazar promo code ${promo.promoCode} at checkout: ${link}`;
+    const text = `Use my Devicetechmart promo code ${promo.promoCode} at checkout: ${link}`;
     try {
       if (navigator.share) {
-        await navigator.share({ title: "GadgetBazar promo code", text });
+        await navigator.share({ title: "Devicetechmart promo code", text });
         return;
       }
       await navigator.clipboard.writeText(text);
@@ -145,7 +145,7 @@ function PromoAccount() {
           </li>
           <li>
             <span className="font-semibold text-ink">2. Share your code.</span> Send your code to a friend who
-            wants to shop on GadgetBazar. They enter it in the promo-code box before paying.
+            wants to shop on Devicetechmart. They enter it in the promo-code box before paying.
           </li>
           <li>
             <span className="font-semibold text-ink">3. You earn credits.</span> You get 1 credit for every{" "}
@@ -156,7 +156,7 @@ function PromoAccount() {
         </ol>
         <p className="rounded-xl bg-white/80 p-3 text-[11px] leading-relaxed text-muted">
           <span className="font-semibold text-ink">Spending credits:</span> save at least{" "}
-          {promo.threshold} credits and your balance is applied automatically at checkout. GadgetBazar sets
+          {promo.threshold} credits and your balance is applied automatically at checkout. Devicetechmart sets
           what one credit is worth, credits are applied to your cart at checkout, and delivery is never
           discounted. Cancelling or refunding an order returns the credits you used.
         </p>

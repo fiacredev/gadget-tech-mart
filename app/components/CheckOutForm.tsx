@@ -471,7 +471,7 @@ export default function CheckoutForm() {
       <div className="max-w-md rounded-2xl bg-surface p-6">
         <h2 className="text-sm font-bold">Sign in to check out</h2>
         <p className="mt-2 text-xs text-muted">
-          Orders are tied to your GadgetBazar account so you can track and cancel them. Your cart is saved on this device.
+          Orders are tied to your Devicetechmart account so you can track and cancel them. Your cart is saved on this device.
         </p>
         <div className="mt-5 flex gap-3">
           <Link href={`/login?next=${encodeURIComponent(nextPath)}`} className="rounded-full bg-brand px-6 py-2.5 text-xs font-semibold text-white hover:bg-brand-dark">Sign in</Link>
@@ -621,7 +621,7 @@ export default function CheckoutForm() {
               [
                 "pickup",
                 "Pick up at our store",
-                `Free. Collect your items at ${groups[0]?.shop.name ?? "GadgetBazar"}${groups[0]?.shop.doorNumber ? `, Store ${groups[0].shop.doorNumber}` : ""}.`,
+                `Free. Collect your items at ${groups[0]?.shop.name ?? "Devicetechmart"}${groups[0]?.shop.doorNumber ? `, Store ${groups[0].shop.doorNumber}` : ""}.`,
               ],
               ["delivery", "Delivery to your address", `${money(DELIVERY_FEE)} total for this order.`],
             ] as const).map(([value, title, description]) => (
@@ -641,7 +641,7 @@ export default function CheckoutForm() {
               <textarea value={address.notes} onChange={(e) => setAddress({ ...address, notes: e.target.value })}
                 rows={2} placeholder="Delivery notes (optional)" aria-label="Delivery notes" className={input} />
               <p className="text-[11px] text-muted">
-                Your items are packed together at GadgetBazar and delivered to your address in one delivery.
+                Your items are packed together at Devicetechmart and delivered to your address in one delivery.
               </p>
             </div>
           )}
@@ -704,8 +704,8 @@ export default function CheckoutForm() {
         </dl>
         <p className="mt-3 text-[11px] text-muted">
           {method === "delivery"
-            ? "Your items are collected from GadgetBazar and delivered together, so the delivery fee is charged once."
-            : "Collect your items from GadgetBazar at the store number shown on your confirmation."}
+            ? "Your items are collected from Devicetechmart and delivered together, so the delivery fee is charged once."
+            : "Collect your items from Devicetechmart at the store number shown on your confirmation."}
         </p>
         <p className="mt-2 text-[11px] text-muted">
           {credits.discount > 0
@@ -716,7 +716,7 @@ export default function CheckoutForm() {
         </p>
         <p className="mt-2 flex items-start gap-1.5 text-[11px] text-muted">
           <LockIcon className="mt-0.5 size-3.5 shrink-0 text-green-700" />
-          <span>On the next step you can pay by card or with Mobile Money on Flutterwave&apos;s secure page. GadgetBazar never sees or stores your full card number or PIN.</span>
+          <span>On the next step you can pay by card or with Mobile Money on Flutterwave&apos;s secure page. Devicetechmart never sees or stores your full card number or PIN.</span>
         </p>
         {promoCode.trim() && (
           <p className="mt-3 rounded-lg bg-green-50 p-2 text-[11px] text-green-800">

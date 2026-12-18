@@ -21,7 +21,7 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   async redirects() {
-    // The storefront sells from one GadgetBazar store; legacy store-directory
+    // The storefront sells from one Devicetechmart store; legacy store-directory
     // links send shoppers to the full product catalogue.
     return [
       { source: "/shops", destination: "/collection", permanent: false },

@@ -116,7 +116,7 @@ export default function CollectionBrowser() {
       {error ? (
         <div className="py-16 text-center text-sm text-muted">
           <p>{error}</p>
-          <p className="mt-2 text-xs">Make sure the GadgetBazar API is running on port 5000.</p>
+          <p className="mt-2 text-xs">Make sure the Devicetechmart API is running on port 5000.</p>
         </div>
       ) : loading && !products.length ? (
         <div className="grid grid-cols-2 gap-x-5 gap-y-9 md:grid-cols-4">

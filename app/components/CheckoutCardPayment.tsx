@@ -245,12 +245,12 @@ export default function CheckoutCardPayment({
 
   const description =
     step === "pin"
-      ? "Your bank asked for the PIN for this card. GadgetBazar never stores it."
+      ? "Your bank asked for the PIN for this card. Devicetechmart never stores it."
       : step === "avs"
         ? "Your bank checks these billing details. Use the address registered to the card."
         : step === "otp"
           ? "We sent a one-time code to the phone number registered with your bank."
-          : `Your order is reserved. The card is charged ${cardCharge}, then we'll send it to GadgetBazar to prepare.`;
+          : `Your order is reserved. The card is charged ${cardCharge}, then we'll send it to Devicetechmart to prepare.`;
 
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start">
@@ -579,7 +579,7 @@ export default function CheckoutCardPayment({
             <p className="flex items-start gap-2 text-[10px] leading-relaxed text-muted">
               <LockIcon className="mt-0.5 size-3.5 shrink-0 text-green-700" />
               <span>
-                Card details are encrypted in transit and processed by Flutterwave. GadgetBazar never stores your
+                Card details are encrypted in transit and processed by Flutterwave. Devicetechmart never stores your
                 full card number or PIN.
               </span>
             </p>
@@ -625,7 +625,7 @@ export default function CheckoutCardPayment({
         noteText={
           checkout.fulfilment === "delivery"
             ? "Charged once for this checkout. Your order is delivered together for a single delivery fee."
-            : "Charged once for this checkout. Collect your items from GadgetBazar at no delivery cost."
+            : "Charged once for this checkout. Collect your items from Devicetechmart at no delivery cost."
         }
         noteIcon={
           <Image

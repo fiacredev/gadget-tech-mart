@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import CheckoutForm from "../components/CheckOutForm";
 import Breadcrumb from "../components/BreadCrumb";
 
-export const metadata = { title: "Checkout | GadgetBazar" };
+export const metadata = { title: "Checkout | Devicetechmart" };
 
 export default function CheckoutPage() {
   return (

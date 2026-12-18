@@ -124,8 +124,8 @@ export function useCartDetails() {
       const product = catalog[line.productId];
       if (!product) return [];
       const shop = product.shop ?? {
-        id: product.shopId || "shop-gadgetbazar",
-        name: "GadgetBazar",
+        id: product.shopId || "shop-devicetechmart",
+        name: "Devicetechmart",
         doorNumber: "",
         floor: "",
         address: "",

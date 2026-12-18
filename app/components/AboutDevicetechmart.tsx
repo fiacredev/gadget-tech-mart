@@ -1,16 +1,16 @@
 import GadgetImage from "./GadgetImage";
 import { BoltIcon, ShieldIcon } from "./Icons";
 
-export default function AboutBazar() {
+export default function AboutDevicetechmart() {
   return (
     <section id="about" className="wrapper py-12 md:py-16">
       <div className="mx-auto max-w-2xl text-center">
         <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Who we are</span>
         <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink md:text-[38px]">
-          ABOUT <span className="text-brand">GadgetBazar</span>
+          ABOUT <span className="text-brand">Devicetechmart</span>
         </h2>
         <p className="mt-4 text-[13px] leading-relaxed text-muted">
-          At GadgetBazar, we&apos;re passionate about bringing you the latest and greatest in electronics and
+          At Devicetechmart, we&apos;re passionate about bringing you the latest and greatest in electronics and
           gadgets. From smartwatches and laptops to chargers, speakers, lights and phones, we carefully curate
           every product in our store — so you can compare, choose and check out with confidence.
         </p>
@@ -31,7 +31,7 @@ export default function AboutBazar() {
             </span>
             <p className="mt-3 max-w-md text-[13px] leading-relaxed text-white/85">
               Shop our curated range, compare the latest devices and enjoy one delivery or free pickup from
-              GadgetBazar&apos;s store.
+              Devicetechmart&apos;s store.
             </p>
           </div>
         </div>

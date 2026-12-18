@@ -1,7 +1,7 @@
 import CartView from "../components/CartView";
 import Breadcrumb from "../components/BreadCrumb";
 
-export const metadata = { title: "Cart | GadgetBazar" };
+export const metadata = { title: "Cart | Devicetechmart" };
 
 export default function CartPage() {
   return (

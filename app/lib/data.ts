@@ -28,8 +28,8 @@ export {
 // (with the curated electronics fallback in ./catalogue).
 export const faqs = [
   {
-    q: "What is GadgetBazar?",
-    a: "GadgetBazar is a single independent electronics store in Kigali. We curate and sell every gadget in our catalogue ourselves, from one store — Store G-01.",
+    q: "What is Devicetechmart?",
+    a: "Devicetechmart is a single independent electronics store in Kigali. We curate and sell every gadget in our catalogue ourselves, from one store — Store G-01.",
   },
   {
     q: "How much does a gadget cost?",
@@ -37,14 +37,14 @@ export const faqs = [
   },
   {
     q: "Where can I buy?",
-    a: "Buy online from GadgetBazar and choose delivery, or collect your order in person from our store at Store G-01.",
+    a: "Buy online from Devicetechmart and choose delivery, or collect your order in person from our store at Store G-01.",
   },
   {
     q: "How do I cancel an order?",
-    a: "Open your orders and select Cancel before GadgetBazar marks the order ready.",
+    a: "Open your orders and select Cancel before Devicetechmart marks the order ready.",
   },
   {
-    q: "What can I buy on GadgetBazar?",
+    q: "What can I buy on Devicetechmart?",
     a: "Smartwatches, laptops, phones, headphones, JBL speakers, chargers, power banks, smart lights and more — all from our store.",
   },
   {

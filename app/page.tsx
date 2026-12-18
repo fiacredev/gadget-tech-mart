@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Hero from "./components/Hero";
-import AboutBazar from "./components/AboutBazar";
+import AboutDevicetechmart from "./components/AboutDevicetechmart";
 import ProductSection from "./components/ProductSection";
 import BestCollection from "./components/BestCollection";
 import PromoBanner from "./components/PromoBanner";
@@ -10,17 +10,17 @@ import Faq from "./components/Faq";
 import { getProducts } from "./lib/api";
 
 export const metadata: Metadata = {
-  title: "GadgetBazar | Smart Electronics & Gadgets Store",
+  title: "Devicetechmart | Smart Electronics & Gadgets Store",
   description:
-    "Browse and buy smart electronics from GadgetBazar. Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more.",
+    "Browse and buy smart electronics from Devicetechmart. Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     url: "/",
-    title: "GadgetBazar | Smart Electronics & Gadgets Store",
+    title: "Devicetechmart | Smart Electronics & Gadgets Store",
     description:
-      "Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more at GadgetBazar.",
+      "Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more at Devicetechmart.",
   },
 };
 
@@ -76,7 +76,7 @@ export default function Home() {
       <Suspense fallback={<div className="wrapper min-h-[560px] py-10" />}>
         <FeaturedHero />
       </Suspense>
-      <AboutBazar />
+      <AboutDevicetechmart />
       <Suspense fallback={<SectionSkeleton />}>
         <BestSellersSection />
       </Suspense>

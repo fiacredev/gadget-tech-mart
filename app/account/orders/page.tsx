@@ -110,7 +110,7 @@ function CustomerOrders() {
                 {checkout.orders.map((order) => (
                   <li key={order.id} className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
                     <div>
-                      <p className="font-semibold">{order.seller?.name ?? "GadgetBazar"}</p>
+                      <p className="font-semibold">{order.seller?.name ?? "Devicetechmart"}</p>
                       <p className="mt-0.5 text-[11px] text-muted">
                         {order.items.length} item{order.items.length > 1 ? "s" : ""} · {money(order.total)}
                         {order.creditDiscount > 0 ? ` · ${order.creditsRedeemed} credit${order.creditsRedeemed === 1 ? "" : "s"} applied` : ""}
@@ -136,7 +136,7 @@ function CustomerOrders() {
                 <span className="text-muted">
                   {checkout.fulfilment === "delivery"
                     ? `Delivery ${checkout.deliveryFee ? money(checkout.deliveryFee) : "free"}`
-                    : "Free pickup at GadgetBazar"}
+                    : "Free pickup at Devicetechmart"}
                 </span>
                 {checkout.status === "pending" && (
                   <button onClick={() => cancel(checkout)} disabled={acting === checkout.reference} className="ml-auto text-red-600 underline disabled:opacity-50">

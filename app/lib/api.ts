@@ -1,4 +1,4 @@
-// Typed client for the GadgetBazar backend.
+// Typed client for the Devicetechmart backend.
 //
 // Browser calls go through /backend-api on the storefront's own origin, which
 // next.config.ts proxies to the Express API. This keeps the httpOnly session
@@ -998,7 +998,7 @@ async function request<T>(path: string, options: RequestOptions = {}): Promise<T
       credentials: "include",
     });
   } catch {
-    throw new ApiError(0, "Could not reach the GadgetBazar API. Is the backend running?");
+    throw new ApiError(0, "Could not reach the Devicetechmart API. Is the backend running?");
   }
 
   const data = await response.json().catch(() => null);

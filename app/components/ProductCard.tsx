@@ -48,7 +48,7 @@ export default function ProductCard({ product }: { product: Product }) {
       </div>
       <div className="mt-2 flex items-center justify-between gap-3 px-1 text-[10px] text-muted">
         <span className="truncate font-semibold text-ink/70">
-          {shop?.name ?? "GadgetBazar"}
+          {shop?.name ?? "Devicetechmart"}
           {shop?.doorNumber ? ` · Store ${shop.doorNumber}` : ""}
         </span>
         <span className="shrink-0 capitalize">{product.category}</span>

@@ -12,12 +12,12 @@ const siteUrl = "https://devicetechmart.fiacrejr.tech";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "GadgetBazar | Smart Electronics & Gadgets Store",
+  title: "Devicetechmart | Smart Electronics & Gadgets Store",
   description:
-    "GadgetBazar is your one-stop electronics store for smartwatches, laptops, phones, JBL speakers, chargers, lights and more.",
-  applicationName: "GadgetBazar",
+    "Devicetechmart is your one-stop electronics store for smartwatches, laptops, phones, JBL speakers, chargers, lights and more.",
+  applicationName: "Devicetechmart",
   keywords: [
-    "GadgetBazar",
+    "Devicetechmart",
     "electronics store",
     "buy gadgets online",
     "smartwatches",
@@ -29,17 +29,17 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: "website",
-    siteName: "GadgetBazar",
-    title: "GadgetBazar | Smart Electronics & Gadgets Store",
+    siteName: "Devicetechmart",
+    title: "Devicetechmart | Smart Electronics & Gadgets Store",
     description:
-      "Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more at GadgetBazar.",
+      "Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more at Devicetechmart.",
     url: siteUrl,
   },
   twitter: {
     card: "summary",
-    title: "GadgetBazar | Smart Electronics & Gadgets Store",
+    title: "Devicetechmart | Smart Electronics & Gadgets Store",
     description:
-      "Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more on GadgetBazar.",
+      "Discover smartwatches, laptops, phones, JBL speakers, chargers, lights and more on Devicetechmart.",
   },
   verification: {
     google: "oCA-Z8Npg44yQQFx_TsYrfXefMRSy8pJSelrE7LKxbI",

@@ -1,6 +1,6 @@
 import Breadcrumb from "../components/BreadCrumb";
 
-export const metadata = { title: "Privacy Policy | GadgetBazar" };
+export const metadata = { title: "Privacy Policy | Devicetechmart" };
 
 const sections = [
   {
@@ -9,7 +9,7 @@ const sections = [
   },
   {
     title: "How we use it",
-    body: "Your details are used by GadgetBazar to prepare your pickup or delivery order and contact you about it. We do not sell your information.",
+    body: "Your details are used by Devicetechmart to prepare your pickup or delivery order and contact you about it. We do not sell your information.",
   },
   {
     title: "Your cart",
@@ -17,7 +17,7 @@ const sections = [
   },
   {
     title: "Contact",
-    body: "Questions about your data can be raised with GadgetBazar using the contact details on our website or the store number shown on your order confirmation.",
+    body: "Questions about your data can be raised with Devicetechmart using the contact details on our website or the store number shown on your order confirmation.",
   },
 ];
 

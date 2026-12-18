@@ -107,7 +107,7 @@ function SellerOverview() {
       <section className="rounded-2xl bg-surface p-6">
         <h2 className="text-sm font-bold">Store profile</h2>
         <p className="mt-2 text-xs text-muted">
-          {seller?.shopName || "GadgetBazar"} {seller?.doorNumber ? `· Store ${seller.doorNumber}` : "· Add your store number so customers can find you."}
+          {seller?.shopName || "Devicetechmart"} {seller?.doorNumber ? `· Store ${seller.doorNumber}` : "· Add your store number so customers can find you."}
         </p>
         <p className="mt-1 text-xs text-muted">
           Customer credits: {seller?.creditValue ? `${money(seller.creditValue)} off per credit after ${CREDIT_REDEMPTION_THRESHOLD} saved` : "not accepted at checkout"}

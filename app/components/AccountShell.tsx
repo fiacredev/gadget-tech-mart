@@ -53,8 +53,8 @@ export default function AccountShell({
           <h1 className="text-lg font-bold">Please sign in</h1>
           <p className="mt-2 text-xs text-muted">
             {role === "seller"
-              ? "This dashboard is for the GadgetBazar store owner."
-              : "This area is for customers with a GadgetBazar account."}
+              ? "This dashboard is for the Devicetechmart store owner."
+              : "This area is for customers with a Devicetechmart account."}
           </p>
           <div className="mt-5 flex gap-3">
             <Link href={`/login?role=${role}&next=${encodeURIComponent(next)}`} className="rounded-full bg-brand px-6 py-2.5 text-xs font-semibold text-white hover:bg-brand-dark">Sign in</Link>
@@ -74,7 +74,7 @@ export default function AccountShell({
           <h1 className="text-lg font-bold">Wrong account type</h1>
           <p className="mt-2 text-xs text-muted">
             You are signed in as {session.role === "seller" ? "the store owner" : "a customer"}. This page needs{" "}
-            {role === "seller" ? "the GadgetBazar store owner" : "a customer account"}.
+            {role === "seller" ? "the Devicetechmart store owner" : "a customer account"}.
           </p>
           <Link href={session.role === "seller" ? "/seller" : "/account"} className="mt-5 inline-block rounded-full bg-brand px-6 py-2.5 text-xs font-semibold text-white hover:bg-brand-dark">
             Go to my dashboard

@@ -58,7 +58,7 @@ function SellerCheckouts() {
   return (
     <div>
       <p className="mb-5 max-w-2xl text-xs text-muted">
-        Every paid GadgetBazar checkout appears here with its delivery or pickup details.
+        Every paid Devicetechmart checkout appears here with its delivery or pickup details.
       </p>
 
       <div className="mb-6 flex flex-wrap gap-2 text-xs">
@@ -115,7 +115,7 @@ function SellerCheckouts() {
                 <span className="text-muted">
                   {checkout.fulfilment === "delivery"
                     ? `Delivery fee ${checkout.deliveryFee ? money(checkout.deliveryFee) : "free"} for this order`
-                    : "Customer collects from GadgetBazar"}
+                    : "Customer collects from Devicetechmart"}
                 </span>
                 {(checkout.paymentStatus === "unpaid" || checkout.paymentStatus === "failed") && (
                   <span className="font-semibold text-amber-700">Customer payment not completed</span>

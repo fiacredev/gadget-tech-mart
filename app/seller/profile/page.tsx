@@ -86,7 +86,7 @@ function SellerProfile() {
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_340px]">
       <form onSubmit={save} className="space-y-4 rounded-2xl border border-black/10 p-6">
-        <h2 className="text-sm font-bold">How customers see GadgetBazar</h2>
+        <h2 className="text-sm font-bold">How customers see Devicetechmart</h2>
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="text-xs font-semibold">Store name
             <input value={profile.shopName} onChange={(e) => setProfile({ ...profile, shopName: e.target.value })} className={`${field} mt-1`} />
@@ -123,7 +123,7 @@ function SellerProfile() {
           </label>
           <p className="mt-2 text-[11px] leading-relaxed text-muted">
             When a customer has saved at least {CREDIT_REDEMPTION_THRESHOLD} promo credits, this amount is
-            taken off their goods at checkout automatically at GadgetBazar. The discount is capped at the
+            taken off their goods at checkout automatically at Devicetechmart. The discount is capped at the
             value of the goods and never applies to delivery. Set 0 to stop accepting credits.
           </p>
         </div>

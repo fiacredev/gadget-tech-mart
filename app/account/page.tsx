@@ -152,7 +152,7 @@ function CustomerAccount() {
         <section className="rounded-2xl bg-surface p-6">
           <h2 className="text-sm font-bold">Marketing emails</h2>
           <p className="mt-2 text-xs text-muted">
-            {consent?.granted ? "You are opted in to GadgetBazar news and offers." : "You are not receiving marketing emails."}
+            {consent?.granted ? "You are opted in to Devicetechmart news and offers." : "You are not receiving marketing emails."}
           </p>
           <button onClick={toggleConsent} className="mt-4 rounded-full border border-ink px-5 py-2 text-xs font-semibold hover:bg-ink hover:text-white">
             {consent?.granted ? "Turn off marketing" : "Opt in"}

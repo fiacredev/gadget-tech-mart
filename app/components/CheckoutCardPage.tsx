@@ -127,7 +127,7 @@ export default function CheckoutCardPage() {
       <div className="max-w-md rounded-2xl bg-surface p-6">
         <h2 className="text-sm font-bold">Sign in to pay by card</h2>
         <p className="mt-2 text-xs text-muted">
-          Orders are tied to your GadgetBazar account so you can track and cancel them. Your card details are
+          Orders are tied to your Devicetechmart account so you can track and cancel them. Your card details are
           never stored.
         </p>
         <div className="mt-5 flex gap-3">

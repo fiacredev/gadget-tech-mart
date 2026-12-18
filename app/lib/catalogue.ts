@@ -29,11 +29,11 @@ function optionStock(entries: [string, number][]): SizeStock[] {
 
 const shops: Shop[] = [
   {
-    id: "shop-gadgetbazar",
-    name: "GadgetBazar",
+    id: "shop-devicetechmart",
+    name: "Devicetechmart",
     doorNumber: "G-01",
     floor: "Ground floor",
-    address: "GadgetBazar Arcade, Kigali",
+    address: "Devicetechmart Arcade, Kigali",
     description: "Our single store for smartwatches, phones, audio, laptops and everyday tech essentials.",
     phone: "+250 788 300 101",
     creditValue: 1000,
@@ -66,7 +66,7 @@ const seeds: Seed[] = [
     description:
       "Professional octagonal softbox light with adjustable stand for studio photography, product shots and video recording.",
     images: ["/gadgets/products/studio-softbox-light-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Single kit",3]],
     soldCount: 66,
     daysAgo: 1,
@@ -80,7 +80,7 @@ const seeds: Seed[] = [
     description:
       "Sturdy round stool with a cushioned seat and metal frame, suitable for the shop counter, salon or home.",
     images: ["/gadgets/products/bar-stools-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Blue",4],["Grey",4],["Black",4]],
     soldCount: 65,
     daysAgo: 2,
@@ -94,7 +94,7 @@ const seeds: Seed[] = [
     description:
       "Compact 10-inch wireless touch keyboard with built-in touchpad, compatible with Windows, Android and iOS devices.",
     images: ["/gadgets/products/touch-wireless-keyboard-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",8]],
     soldCount: 64,
     daysAgo: 3,
@@ -108,7 +108,7 @@ const seeds: Seed[] = [
     description:
       "Portable high-power party speaker with bright RGB lights, FM radio, Bluetooth and a built-in 8000mAh rechargeable battery.",
     images: ["/gadgets/products/s69-pro-party-speaker-1.jpeg","/gadgets/products/s69-pro-party-speaker-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",4]],
     soldCount: 63,
     daysAgo: 4,
@@ -122,7 +122,7 @@ const seeds: Seed[] = [
     description:
       "Durable multi-tip charging cable with Lightning, USB-C and Micro-USB connectors for charging all your everyday devices.",
     images: ["/gadgets/products/3-in-1-charging-cable-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",15]],
     soldCount: 62,
     daysAgo: 5,
@@ -136,7 +136,7 @@ const seeds: Seed[] = [
     description:
       "High-speed HDMI cable for crisp HD video and audio between TVs, monitors, projectors and streaming devices.",
     images: ["/gadgets/products/hdtv-premium-hdmi-cable-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["1.5m",10]],
     soldCount: 61,
     daysAgo: 6,
@@ -150,7 +150,7 @@ const seeds: Seed[] = [
     description:
       "High-capacity 20,000mAh power bank with digital battery display and dual USB output for charging phones and accessories on the go.",
     images: ["/gadgets/products/20000mah-power-bank-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",9]],
     soldCount: 60,
     daysAgo: 7,
@@ -164,7 +164,7 @@ const seeds: Seed[] = [
     description:
       "Reliable wired Dell optical mouse with 2000 DPI tracking for smooth everyday office and home computing.",
     images: ["/gadgets/products/dell-optical-mouse-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10]],
     soldCount: 59,
     daysAgo: 8,
@@ -178,7 +178,7 @@ const seeds: Seed[] = [
     description:
       "Clip-on lavalier microphone with windscreen for clear voice recording, interviews, videos and live streaming.",
     images: ["/gadgets/products/qy66-lavalier-microphone-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",8]],
     soldCount: 58,
     daysAgo: 9,
@@ -192,7 +192,7 @@ const seeds: Seed[] = [
     description:
       "Wireless air mouse and presenter remote with gyroscope control, ideal for smart TVs, Android boxes and presentations.",
     images: ["/gadgets/products/air-fly-mouse-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7]],
     soldCount: 57,
     daysAgo: 10,
@@ -206,7 +206,7 @@ const seeds: Seed[] = [
     description:
       "USB 3.0 HDMI video capture card for recording and streaming gameplay or connecting a camera to your computer.",
     images: ["/gadgets/products/hdtv-usb-capture-card-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",6]],
     soldCount: 56,
     daysAgo: 11,
@@ -220,7 +220,7 @@ const seeds: Seed[] = [
     description:
       "High-efficiency USB-A to USB-C cable designed for fast charging and high-speed data transmission.",
     images: ["/gadgets/products/moxom-usb-c-cable-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["1m",14]],
     soldCount: 55,
     daysAgo: 12,
@@ -234,7 +234,7 @@ const seeds: Seed[] = [
     description:
       "Compact USB Wi-Fi adapter that adds wireless connectivity to desktop and laptop computers.",
     images: ["/gadgets/products/usb-wifi-adapter-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",12]],
     soldCount: 54,
     daysAgo: 13,
@@ -248,7 +248,7 @@ const seeds: Seed[] = [
     description:
       "USB-C to Gigabit Ethernet adapter for fast, stable wired internet on modern laptops and tablets.",
     images: ["/gadgets/products/type-c-ethernet-adapter-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",7]],
     soldCount: 53,
     daysAgo: 14,
@@ -262,7 +262,7 @@ const seeds: Seed[] = [
     description:
       "High-gain USB Wi-Fi adapter with external antenna for stronger wireless reception on desktops and laptops.",
     images: ["/gadgets/products/wifi-adapter-antenna-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",9]],
     soldCount: 52,
     daysAgo: 15,
@@ -276,7 +276,7 @@ const seeds: Seed[] = [
     description:
       "Fast SanDisk Extreme Pro microSD memory card for action cameras, drones, phones and portable media devices.",
     images: ["/gadgets/products/sandisk-extreme-pro-microsd-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["128GB",5]],
     soldCount: 51,
     daysAgo: 16,
@@ -290,7 +290,7 @@ const seeds: Seed[] = [
     description:
       "Durable padded backpack with multiple compartments for carrying a laptop, charger and daily essentials safely.",
     images: ["/gadgets/products/wapoices-laptop-backpack-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Blue",6]],
     soldCount: 50,
     daysAgo: 17,
@@ -304,7 +304,7 @@ const seeds: Seed[] = [
     description:
       "Xiaomi TV Box S streaming media player with Google TV, 4K HDR output and voice-enabled remote control.",
     images: ["/gadgets/products/xiaomi-tv-box-s-1.jpeg","/gadgets/products/xiaomi-tv-box-s-2.jpeg","/gadgets/products/xiaomi-tv-box-s-3.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["2GB/8GB",5]],
     soldCount: 88,
     daysAgo: 18,
@@ -318,7 +318,7 @@ const seeds: Seed[] = [
     description:
       "Extendable selfie stick and tripod with built-in LED fill light and Bluetooth remote for live streaming and content creation.",
     images: ["/gadgets/products/led-selfie-stick-tripod-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7]],
     soldCount: 48,
     daysAgo: 19,
@@ -332,7 +332,7 @@ const seeds: Seed[] = [
     description:
       "Lightweight aluminium selfie stick tripod with detachable phone holder and wireless shutter remote.",
     images: ["/gadgets/products/extendable-selfie-tripod-1.jpeg","/gadgets/products/extendable-selfie-tripod-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",8]],
     soldCount: 47,
     daysAgo: 20,
@@ -346,7 +346,7 @@ const seeds: Seed[] = [
     description:
       "Compact full HD projector for movies, gaming and presentations, with an adjustable stand and built-in speaker.",
     images: ["/gadgets/products/full-hd-mini-projector-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",4]],
     soldCount: 46,
     daysAgo: 21,
@@ -360,7 +360,7 @@ const seeds: Seed[] = [
     description:
       "Portable mini projector with bright LED display for home cinema, outdoor movie nights and small presentations.",
     images: ["/gadgets/products/mini-led-projector-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Orange",4]],
     soldCount: 45,
     daysAgo: 22,
@@ -374,7 +374,7 @@ const seeds: Seed[] = [
     description:
       "360-degree panoramic bulb camera with night vision, motion detection and phone app monitoring in a standard E27 socket.",
     images: ["/gadgets/products/e27-smart-camera-bulb-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",8]],
     soldCount: 44,
     daysAgo: 23,
@@ -388,7 +388,7 @@ const seeds: Seed[] = [
     description:
       "Rechargeable professional hair clipper with a sharp steel blade and adjustable cutting length for home grooming.",
     images: ["/gadgets/products/cale-icool-5-hair-clipper-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Gold",6]],
     soldCount: 43,
     daysAgo: 24,
@@ -402,7 +402,7 @@ const seeds: Seed[] = [
     description:
       "Cordless rechargeable hair clipper with precision blade and multiple guards for clean, comfortable haircuts.",
     images: ["/gadgets/products/rechargeable-hair-clipper-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Silver",6]],
     soldCount: 42,
     daysAgo: 25,
@@ -416,7 +416,7 @@ const seeds: Seed[] = [
     description:
       "Amazon Fire TV Stick HD streaming device with Alexa voice remote for watching popular apps in full HD.",
     images: ["/gadgets/products/fire-tv-stick-hd-1.jpeg","/gadgets/products/fire-tv-stick-hd-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["HD",6]],
     soldCount: 41,
     daysAgo: 26,
@@ -430,7 +430,7 @@ const seeds: Seed[] = [
     description:
       "Portable Huawei 4G LTE mobile Wi-Fi hotspot with long battery life for internet access anywhere.",
     images: ["/gadgets/products/huawei-4g-mobile-wifi-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",5]],
     soldCount: 40,
     daysAgo: 27,
@@ -444,7 +444,7 @@ const seeds: Seed[] = [
     description:
       "Slim portable 2TB external hard drive with USB 3.0 for fast backups and extra storage for work, photos and media.",
     images: ["/gadgets/products/toshiba-canvio-basics-2tb-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["2TB",5]],
     soldCount: 39,
     daysAgo: 28,
@@ -458,7 +458,7 @@ const seeds: Seed[] = [
     description:
       "Compact Xiaomi Mi TV Stick with Android TV, full HD streaming and a Bluetooth voice remote.",
     images: ["/gadgets/products/xiaomi-mi-tv-stick-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["FHD",6]],
     soldCount: 38,
     daysAgo: 29,
@@ -472,7 +472,7 @@ const seeds: Seed[] = [
     description:
       "4G LTE wireless modem and Wi-Fi router with SIM slot and 300Mbps speeds for homes and small offices.",
     images: ["/gadgets/products/fcelek-4g-lte-router-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["300Mbps",5]],
     soldCount: 37,
     daysAgo: 30,
@@ -486,7 +486,7 @@ const seeds: Seed[] = [
     description:
       "True wireless JBL earbuds with active noise cancelling, pure bass sound and a compact charging case.",
     images: ["/gadgets/products/jbl-tune-230nc-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7]],
     soldCount: 36,
     daysAgo: 31,
@@ -500,7 +500,7 @@ const seeds: Seed[] = [
     description:
       "Premium Samsung wireless earbuds with intelligent ANC, rich 24-bit audio and a comfortable secure fit.",
     images: ["/gadgets/products/samsung-galaxy-buds2-pro-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Graphite",4]],
     soldCount: 90,
     daysAgo: 32,
@@ -514,7 +514,7 @@ const seeds: Seed[] = [
     description:
       "Lightweight JBL on-ear wireless headphones with JBL Pure Bass sound and long battery life.",
     images: ["/gadgets/products/jbl-tune-520bt-1.jpeg","/gadgets/products/jbl-tune-520bt-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7],["Blue",5]],
     soldCount: 80,
     daysAgo: 33,
@@ -528,7 +528,7 @@ const seeds: Seed[] = [
     description:
       "Adjustable multifunction desktop phone and tablet stand with foldable design for comfortable viewing.",
     images: ["/gadgets/products/winstar-cj36-phone-stand-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",12]],
     soldCount: 33,
     daysAgo: 34,
@@ -542,7 +542,7 @@ const seeds: Seed[] = [
     description:
       "Compact wireless lavalier microphone system with noise reduction and charging case for interviews and videos.",
     images: ["/gadgets/products/j30-wireless-microphone-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Type-C",6],["Lightning",6]],
     soldCount: 32,
     daysAgo: 35,
@@ -556,7 +556,7 @@ const seeds: Seed[] = [
     description:
       "TP-Link wireless N router with 300Mbps speeds and wide coverage for everyday home internet.",
     images: ["/gadgets/products/tp-link-300mbps-router-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",6]],
     soldCount: 31,
     daysAgo: 36,
@@ -570,7 +570,7 @@ const seeds: Seed[] = [
     description:
       "Ultra-portable JBL Bluetooth speaker with bold sound, waterproof design and long playtime.",
     images: ["/gadgets/products/jbl-go-5-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",8],["Blue",6]],
     soldCount: 112,
     daysAgo: 37,
@@ -584,7 +584,7 @@ const seeds: Seed[] = [
     description:
       "D-Link 4G LTE router with N300 Wi-Fi, SIM card slot and WPA3 security for fast home internet.",
     images: ["/gadgets/products/d-link-dwr-m920-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",5]],
     soldCount: 29,
     daysAgo: 38,
@@ -598,7 +598,7 @@ const seeds: Seed[] = [
     description:
       "Official-style DualShock 4 wireless controller for PlayStation 4 with responsive thumbsticks, triggers and share button.",
     images: ["/gadgets/products/ps4-dualshock-4-controller-1.jpeg","/gadgets/products/ps4-dualshock-4-controller-2.jpeg","/gadgets/products/ps4-dualshock-4-controller-3.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6]],
     soldCount: 28,
     daysAgo: 39,
@@ -612,7 +612,7 @@ const seeds: Seed[] = [
     description:
       "Compact mini portable printer for receipts, labels, notes and photos, with Bluetooth phone connectivity.",
     images: ["/gadgets/products/xprinter-mini-printer-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",4]],
     soldCount: 27,
     daysAgo: 40,
@@ -626,7 +626,7 @@ const seeds: Seed[] = [
     description:
       "Full HD 360-degree pan-and-tilt indoor security camera with night vision, motion tracking and mobile app access.",
     images: ["/gadgets/products/360-smart-security-camera-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",7]],
     soldCount: 26,
     daysAgo: 41,
@@ -640,7 +640,7 @@ const seeds: Seed[] = [
     description:
       "Beats Solo3 wireless on-ear headphones with up to 40 hours of battery life and rich, balanced sound.",
     images: ["/gadgets/products/beats-solo3-headphones-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",5]],
     soldCount: 25,
     daysAgo: 42,
@@ -654,7 +654,7 @@ const seeds: Seed[] = [
     description:
       "Multi-outlet extension power strip with surge protection and USB charging ports for home and office devices.",
     images: ["/gadgets/products/power-strip-with-usb-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["1.5m",10]],
     soldCount: 24,
     daysAgo: 43,
@@ -668,7 +668,7 @@ const seeds: Seed[] = [
     description:
       "Modio M132 dual-SIM Android smartphone with a large display, triple rear camera and all-day battery.",
     images: ["/gadgets/products/modio-m132-smartphone-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["64GB",6]],
     soldCount: 23,
     daysAgo: 44,
@@ -682,7 +682,7 @@ const seeds: Seed[] = [
     description:
       "TP-Link AC750 dual-band Wi-Fi range extender that boosts coverage and removes dead zones at home.",
     images: ["/gadgets/products/tp-link-ac750-extender-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",6]],
     soldCount: 22,
     daysAgo: 45,
@@ -696,7 +696,7 @@ const seeds: Seed[] = [
     description:
       "Kid-friendly Modio M73 Android tablet with a protective bumper case, parental controls and preloaded learning apps.",
     images: ["/gadgets/products/modio-m73-kids-tablet-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Pink",4],["Blue",4]],
     soldCount: 21,
     daysAgo: 46,
@@ -710,7 +710,7 @@ const seeds: Seed[] = [
     description:
       "Powerful JBL Boombox 3 Bluetooth speaker with deep bass, 24-hour battery life and rugged waterproof build.",
     images: ["/gadgets/products/jbl-boombox-3-1.jpeg","/gadgets/products/jbl-boombox-3-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",3]],
     soldCount: 105,
     daysAgo: 47,
@@ -724,7 +724,7 @@ const seeds: Seed[] = [
     description:
       "Philips NeoPix 110 home projector with HD resolution and easy setup for movies, gaming and presentations.",
     images: ["/gadgets/products/philips-neopix-110-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",3]],
     soldCount: 19,
     daysAgo: 48,
@@ -738,7 +738,7 @@ const seeds: Seed[] = [
     description:
       "JBL PartyBox Club 120 party speaker with powerful sound, dynamic light show and splash-proof design.",
     images: ["/gadgets/products/jbl-partybox-club-120-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",3]],
     soldCount: 18,
     daysAgo: 49,
@@ -752,7 +752,7 @@ const seeds: Seed[] = [
     description:
       "JBL Xtreme 4 Bluetooth speaker with massive JBL Pro Sound, deep bass, rugged waterproof design and long battery life.",
     images: ["/gadgets/products/jbl-xtreme-4-1.jpeg","/gadgets/products/jbl-xtreme-4-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",3]],
     soldCount: 72,
     daysAgo: 50,
@@ -766,7 +766,7 @@ const seeds: Seed[] = [
     description:
       "JBL Charge 5 waterproof Bluetooth speaker with bold sound, built-in power bank and 20 hours of playtime.",
     images: ["/gadgets/products/jbl-charge-5-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",5],["Blue",4]],
     soldCount: 98,
     daysAgo: 51,
@@ -780,7 +780,7 @@ const seeds: Seed[] = [
     description:
       "Harman Kardon Onyx Studio 9 premium Bluetooth speaker with room-filling sound and elegant modern design.",
     images: ["/gadgets/products/harman-kardon-onyx-studio-9-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",3]],
     soldCount: 15,
     daysAgo: 52,
@@ -794,7 +794,7 @@ const seeds: Seed[] = [
     description:
       "Soundcore R50i NC true wireless earbuds with active noise cancelling, powerful bass and 36-hour playtime.",
     images: ["/gadgets/products/soundcore-r50i-nc-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",8],["White",5]],
     soldCount: 94,
     daysAgo: 53,
@@ -808,7 +808,7 @@ const seeds: Seed[] = [
     description:
       "JBL PartyBox Stage 320 high-power party speaker with immersive light show, wheels and Bluetooth connectivity.",
     images: ["/gadgets/products/jbl-partybox-stage-320-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",2]],
     soldCount: 13,
     daysAgo: 54,
@@ -822,7 +822,7 @@ const seeds: Seed[] = [
     description:
       "JBL Flip 7 waterproof Bluetooth speaker with upgraded JBL Pro Sound, 14 hours of playtime and rugged portable design.",
     images: ["/gadgets/products/jbl-flip-7-1.jpeg","/gadgets/products/jbl-flip-7-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6],["Blue",5]],
     soldCount: 120,
     daysAgo: 55,
@@ -836,7 +836,7 @@ const seeds: Seed[] = [
     description:
       "Dual-channel JBL wireless microphone system with receiver for karaoke, events and presentations.",
     images: ["/gadgets/products/jbl-wireless-microphone-set-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Dual",6]],
     soldCount: 11,
     daysAgo: 56,
@@ -850,7 +850,7 @@ const seeds: Seed[] = [
     description:
       "Weatherproof Xiaomi outdoor security camera with high-resolution video, night vision and app alerts.",
     images: ["/gadgets/products/xiaomi-outdoor-camera-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",6]],
     soldCount: 10,
     daysAgo: 57,
@@ -864,7 +864,7 @@ const seeds: Seed[] = [
     description:
       "Portable karaoke mixer and amplifier with two wireless microphones, built-in sound effects and Bluetooth playback.",
     images: ["/gadgets/products/karaoke-mixer-mics-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",4]],
     soldCount: 9,
     daysAgo: 58,
@@ -878,7 +878,7 @@ const seeds: Seed[] = [
     description:
       "Wireless game projector with built-in gaming controllers for family entertainment, movies and presentations.",
     images: ["/gadgets/products/2-4g-game-projector-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",4]],
     soldCount: 8,
     daysAgo: 59,
@@ -892,7 +892,7 @@ const seeds: Seed[] = [
     description:
       "Over-ear wireless Bluetooth headphones with active noise cancellation, spatial sound and a protective smart case.",
     images: ["/gadgets/products/airpods-max-2-headphones-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Silver",4],["Black",4]],
     soldCount: 7,
     daysAgo: 60,
@@ -906,7 +906,7 @@ const seeds: Seed[] = [
     description:
       "Dual wireless handheld microphone set with charging case and receiver for parties, karaoke and events.",
     images: ["/gadgets/products/soundmag-m8-microphone-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",5]],
     soldCount: 66,
     daysAgo: 61,
@@ -920,7 +920,7 @@ const seeds: Seed[] = [
     description:
       "Comfortable over-ear wireless headphones with rich bass, built-in microphone and long battery life.",
     images: ["/gadgets/products/wireless-over-ear-headphones-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",8]],
     soldCount: 65,
     daysAgo: 62,
@@ -934,7 +934,7 @@ const seeds: Seed[] = [
     description:
       "Slim Bluetooth soundbar that delivers clear, room-filling sound for your TV, movies and music.",
     images: ["/gadgets/products/bluetooth-soundbar-1.jpeg","/gadgets/products/bluetooth-soundbar-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",5]],
     soldCount: 64,
     daysAgo: 63,
@@ -948,7 +948,7 @@ const seeds: Seed[] = [
     description:
       "Professional live sound card with condenser microphone for streaming, karaoke, podcasts and voice recording.",
     images: ["/gadgets/products/v10s-sound-card-mic-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",5]],
     soldCount: 63,
     daysAgo: 64,
@@ -962,7 +962,7 @@ const seeds: Seed[] = [
     description:
       "Soundcore wireless over-ear headphones with hybrid active noise cancellation and long battery life.",
     images: ["/gadgets/products/soundcore-q20i-headphones-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6]],
     soldCount: 62,
     daysAgo: 65,
@@ -976,7 +976,7 @@ const seeds: Seed[] = [
     description:
       "TP-Link 300Mbps Wi-Fi range extender that strengthens your home wireless signal in weak-coverage areas.",
     images: ["/gadgets/products/tp-link-300mbps-extender-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",8]],
     soldCount: 61,
     daysAgo: 66,
@@ -990,7 +990,7 @@ const seeds: Seed[] = [
     description:
       "Imou Ranger 2 indoor Wi-Fi camera with 360-degree pan, smart tracking, night vision and two-way audio.",
     images: ["/gadgets/products/imou-ranger-2-camera-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",6]],
     soldCount: 60,
     daysAgo: 67,
@@ -1004,7 +1004,7 @@ const seeds: Seed[] = [
     description:
       "Imou full-color outdoor Wi-Fi smart camera with spotlight, human detection and weather-resistant housing.",
     images: ["/gadgets/products/imou-outdoor-camera-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",5]],
     soldCount: 59,
     daysAgo: 68,
@@ -1018,7 +1018,7 @@ const seeds: Seed[] = [
     description:
       "Sunberry HT88 smart security camera with 5MP clarity, night vision and remote monitoring from your phone.",
     images: ["/gadgets/products/sunberry-ht88-camera-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",6]],
     soldCount: 58,
     daysAgo: 69,
@@ -1032,7 +1032,7 @@ const seeds: Seed[] = [
     description:
       "3-axis handheld gimbal stabilizer for smartphones and action cameras, with face tracking and gesture control.",
     images: ["/gadgets/products/f5-gimbal-stabilizer-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",4]],
     soldCount: 57,
     daysAgo: 70,
@@ -1046,7 +1046,7 @@ const seeds: Seed[] = [
     description:
       "TOKQI M02 3-axis smartphone gimbal with remote control, multiple shooting modes and portable design.",
     images: ["/gadgets/products/tokqi-m02-gimbal-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",4]],
     soldCount: 56,
     daysAgo: 71,
@@ -1060,7 +1060,7 @@ const seeds: Seed[] = [
     description:
       "HaiNoTeko Watch 4 smartwatch with fitness tracking, heart-rate monitoring, Bluetooth calling and a bright display.",
     images: ["/gadgets/products/hainoteko-watch-4-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6]],
     soldCount: 55,
     daysAgo: 72,
@@ -1074,7 +1074,7 @@ const seeds: Seed[] = [
     description:
       "HaiNoTeko HN-120 wireless neckband earphones with 120-hour music playtime, TF card support and clear bass.",
     images: ["/gadgets/products/hainoteko-hn-120-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10]],
     soldCount: 54,
     daysAgo: 73,
@@ -1088,7 +1088,7 @@ const seeds: Seed[] = [
     description:
       "HaiNoTeko HN-40 wireless neckband earphones with 40-hour playtime, comfortable fit and clear calls.",
     images: ["/gadgets/products/hainoteko-hn-40-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10]],
     soldCount: 53,
     daysAgo: 74,
@@ -1102,7 +1102,7 @@ const seeds: Seed[] = [
     description:
       "Waterproof HaiNoTeko sports wireless earbuds with super bass, secure ear hooks and long battery life.",
     images: ["/gadgets/products/hainoteko-sports-earbuds-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10]],
     soldCount: 52,
     daysAgo: 75,
@@ -1116,7 +1116,7 @@ const seeds: Seed[] = [
     description:
       "HaiNoTeko RW-01 waterproof smartwatch with fitness modes, heart-rate tracking and Bluetooth notifications.",
     images: ["/gadgets/products/hainoteko-rw-01-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6]],
     soldCount: 51,
     daysAgo: 76,
@@ -1130,7 +1130,7 @@ const seeds: Seed[] = [
     description:
       "DJI Mic 2 wireless microphone system with two transmitters, intelligent noise cancelling and charging case.",
     images: ["/gadgets/products/dji-mic-2-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["2 TX + RX",3]],
     soldCount: 50,
     daysAgo: 77,
@@ -1144,7 +1144,7 @@ const seeds: Seed[] = [
     description:
       "2.4G wireless microphone set with receiver for clear voice capture in videos, interviews and stage use.",
     images: ["/gadgets/products/2-4g-wireless-microphone-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Dual",6]],
     soldCount: 49,
     daysAgo: 78,
@@ -1158,7 +1158,7 @@ const seeds: Seed[] = [
     description:
       "Hollyland Lark M2 wireless lavalier microphone system with compact transmitters, noise cancelling and charging case.",
     images: ["/gadgets/products/hollyland-lark-m2-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["2 TX + RX",3]],
     soldCount: 48,
     daysAgo: 79,
@@ -1172,7 +1172,7 @@ const seeds: Seed[] = [
     description:
       "JBL Tune 720BT over-ear wireless headphones with JBL Pure Bass sound and up to 76 hours of playtime.",
     images: ["/gadgets/products/jbl-tune-720bt-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6],["Blue",4]],
     soldCount: 47,
     daysAgo: 80,
@@ -1186,7 +1186,7 @@ const seeds: Seed[] = [
     description:
       "Sony WH-CH520 wireless on-ear headphones with DSEE Sound, long battery life and comfortable lightweight design.",
     images: ["/gadgets/products/sony-wh-ch520-1.jpeg","/gadgets/products/sony-wh-ch520-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6],["Blue",4]],
     soldCount: 46,
     daysAgo: 81,
@@ -1200,7 +1200,7 @@ const seeds: Seed[] = [
     description:
       "Meetion C490 4-in-1 PC gaming kit including keyboard, mouse, headset and mousepad for a complete setup.",
     images: ["/gadgets/products/meetion-c490-gaming-kit-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",5]],
     soldCount: 45,
     daysAgo: 82,
@@ -1214,7 +1214,7 @@ const seeds: Seed[] = [
     description:
       "PowerMax multi-function power socket with four universal outlets and USB ports for charging up to eight devices.",
     images: ["/gadgets/products/powermax-power-socket-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",8]],
     soldCount: 44,
     daysAgo: 83,
@@ -1228,7 +1228,7 @@ const seeds: Seed[] = [
     description:
       "Multi-channel audio mixer console with microphone for live sound, recording, DJ setups and events.",
     images: ["/gadgets/products/audio-mixer-console-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Standard",3]],
     soldCount: 43,
     daysAgo: 84,
@@ -1242,7 +1242,7 @@ const seeds: Seed[] = [
     description:
       "Logitech H390 USB headset with noise-cancelling microphone and easy inline controls for calls and meetings.",
     images: ["/gadgets/products/logitech-h390-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7]],
     soldCount: 42,
     daysAgo: 85,
@@ -1256,7 +1256,7 @@ const seeds: Seed[] = [
     description:
       "Logitech Zone Vibe 100 wireless headset with noise-cancelling mic and plush earcups for work and play.",
     images: ["/gadgets/products/logitech-zone-vibe-100-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Graphite",5]],
     soldCount: 41,
     daysAgo: 86,
@@ -1270,7 +1270,7 @@ const seeds: Seed[] = [
     description:
       "Logitech H540 USB headset with high-definition sound, noise-cancelling microphone and on-ear controls.",
     images: ["/gadgets/products/logitech-h540-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6]],
     soldCount: 40,
     daysAgo: 87,
@@ -1284,7 +1284,7 @@ const seeds: Seed[] = [
     description:
       "Compact Logitech MK220 wireless keyboard and mouse combo with reliable 2.4GHz connectivity and long battery life.",
     images: ["/gadgets/products/logitech-mk220-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7]],
     soldCount: 39,
     daysAgo: 88,
@@ -1298,7 +1298,7 @@ const seeds: Seed[] = [
     description:
       "Soundcore Liberty 4 NC true wireless earbuds with adaptive noise cancelling, rich sound and wireless charging.",
     images: ["/gadgets/products/soundcore-liberty-4-nc-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",6],["White",4]],
     soldCount: 68,
     daysAgo: 89,
@@ -1312,7 +1312,7 @@ const seeds: Seed[] = [
     description:
       "Logitech M150 wireless mouse with RGB lighting, reliable connectivity and comfortable everyday shape.",
     images: ["/gadgets/products/logitech-m150-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10]],
     soldCount: 37,
     daysAgo: 90,
@@ -1326,7 +1326,7 @@ const seeds: Seed[] = [
     description:
       "Logitech M171 wireless mouse with 12-month battery life and plug-and-play USB receiver.",
     images: ["/gadgets/products/logitech-m171-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10]],
     soldCount: 76,
     daysAgo: 91,
@@ -1340,7 +1340,7 @@ const seeds: Seed[] = [
     description:
       "Apple Magic Mouse with a seamless multi-touch glass surface and rechargeable battery for Mac and iPad.",
     images: ["/gadgets/products/apple-magic-mouse-1.jpeg","/gadgets/products/apple-magic-mouse-2.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["White",5]],
     soldCount: 35,
     daysAgo: 92,
@@ -1354,7 +1354,7 @@ const seeds: Seed[] = [
     description:
       "Logitech M170 wireless mouse with 12-month battery life and comfortable ambidextrous design.",
     images: ["/gadgets/products/logitech-m170-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",10],["Grey",6]],
     soldCount: 34,
     daysAgo: 93,
@@ -1368,7 +1368,7 @@ const seeds: Seed[] = [
     description:
       "Logitech M90 wired optical mouse with precise tracking and a durable plug-and-play USB connection.",
     images: ["/gadgets/products/logitech-m90-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",12]],
     soldCount: 33,
     daysAgo: 94,
@@ -1382,7 +1382,7 @@ const seeds: Seed[] = [
     description:
       "Logitech C270 HD webcam with 720p video, built-in noise-reducing mic and widescreen calling.",
     images: ["/gadgets/products/logitech-c270-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",7]],
     soldCount: 32,
     daysAgo: 95,
@@ -1396,7 +1396,7 @@ const seeds: Seed[] = [
     description:
       "Logitech C920 Pro HD webcam with 1080p video, stereo audio and automatic HD light correction.",
     images: ["/gadgets/products/logitech-c920-pro-1.jpeg"],
-    shopId: "shop-gadgetbazar",
+    shopId: "shop-devicetechmart",
     options: [["Black",5]],
     soldCount: 31,
     daysAgo: 96,

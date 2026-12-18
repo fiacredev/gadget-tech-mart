@@ -91,7 +91,7 @@ export default function CheckoutConfirmation({
           </h2>
           <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-muted">
             {paid
-              ? "Your order is confirmed with GadgetBazar. We'll prepare your items and update the order as we go."
+              ? "Your order is confirmed with Devicetechmart. We'll prepare your items and update the order as we go."
               : isRefunded
                 ? `The ${money(refundedAmount)} payment for this checkout has been refunded to your ${refundTarget}. It can take a few business days to appear.`
                 : mode === "processing"
@@ -181,11 +181,11 @@ export default function CheckoutConfirmation({
             </p>
           </li>
           <li className="rounded-xl bg-surface p-3">
-            <p className="font-semibold">{isRefunded ? "2. Store notified" : "2. GadgetBazar prepares"}</p>
+            <p className="font-semibold">{isRefunded ? "2. Store notified" : "2. Devicetechmart prepares"}</p>
             <p className="mt-1 text-muted">
               {isRefunded
-                ? "GadgetBazar has been told to release the items."
-                : "GadgetBazar prepares your items and updates the order as they go."}
+                ? "Devicetechmart has been told to release the items."
+                : "Devicetechmart prepares your items and updates the order as they go."}
             </p>
           </li>
           <li className="rounded-xl bg-surface p-3">
@@ -197,7 +197,7 @@ export default function CheckoutConfirmation({
                 ? "This checkout is now closed. You can shop again anytime."
                 : checkout?.fulfilment === "delivery"
                   ? "Everything arrives together for the single delivery fee."
-                  : "Collect your items from GadgetBazar at the store number shown on your order."}
+                  : "Collect your items from Devicetechmart at the store number shown on your order."}
             </p>
           </li>
         </ol>
@@ -211,7 +211,7 @@ export default function CheckoutConfirmation({
               <li key={order.id} className="flex flex-wrap items-center justify-between gap-3 py-3 text-xs">
                 <div>
                   <p className="font-semibold">
-                    {order.seller?.name ?? "GadgetBazar"} · Order {order.orderNumber}
+                    {order.seller?.name ?? "Devicetechmart"} · Order {order.orderNumber}
                   </p>
                   <p className="mt-0.5 text-[11px] text-muted">
                     {order.items.length} item{order.items.length > 1 ? "s" : ""} · {money(order.total + delivery)}

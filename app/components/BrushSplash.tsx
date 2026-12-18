@@ -2,7 +2,7 @@
 import { useId } from "react";
 
 // Organic paint-stroke splash used behind product showcase images, matching
-// the blue brush texture in the GadgetBazar design.
+// the blue brush texture in the Devicetechmart design.
 export default function BrushSplash({ className = "" }: { className?: string }) {
   const id = useId().replace(/:/g, "");
   return (

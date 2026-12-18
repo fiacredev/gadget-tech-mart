@@ -11,7 +11,7 @@ export default function BestCollection({ products }: { products: Product[] }) {
         <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Top rated gadgets</span>
         <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink md:text-[38px]">Best Sellers</h2>
         <p className="mx-auto mt-3 max-w-xl text-[13px] leading-relaxed text-muted">
-          Discover our carefully curated collection of premium electronics, hand-picked by GadgetBazar.
+          Discover our carefully curated collection of premium electronics, hand-picked by Devicetechmart.
         </p>
       </div>
       <ProductGrid products={products.slice(0, 4)} />

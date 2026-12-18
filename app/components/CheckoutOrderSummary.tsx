@@ -36,7 +36,7 @@ export default function CheckoutOrderSummary({
       <div className="flex items-center justify-between gap-3">
         <h2 className="text-sm font-bold">Order summary</h2>
         <span className="rounded-full bg-white px-2.5 py-1 text-[10px] font-semibold text-muted">
-          GadgetBazar
+          Devicetechmart
         </span>
       </div>
 
@@ -47,7 +47,7 @@ export default function CheckoutOrderSummary({
           return (
             <li key={order.id} className="flex items-start justify-between gap-3">
               <div>
-                <p className="font-semibold">{order.seller?.name ?? "GadgetBazar"}</p>
+                <p className="font-semibold">{order.seller?.name ?? "Devicetechmart"}</p>
                 <p className="mt-0.5 text-[11px] text-muted">
                   {order.items.length} item{order.items.length > 1 ? "s" : ""}
                   {order.seller?.doorNumber ? ` · Store ${order.seller.doorNumber}` : ""}

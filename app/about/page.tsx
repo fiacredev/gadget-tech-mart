@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Breadcrumb from "../components/BreadCrumb";
 
-export const metadata = { title: "About | GadgetBazar" };
+export const metadata = { title: "About | Devicetechmart" };
 
 export default function AboutPage() {
   return (
@@ -10,10 +10,10 @@ export default function AboutPage() {
       <div className="max-w-2xl">
         <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Who we are</span>
         <h1 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] md:text-4xl">
-          About <span className="text-brand">GadgetBazar</span>
+          About <span className="text-brand">Devicetechmart</span>
         </h1>
         <p className="mt-4 text-sm leading-relaxed text-muted">
-          GadgetBazar is a single independent electronics store in Kigali. We curate every device we sell —
+          Devicetechmart is a single independent electronics store in Kigali. We curate every device we sell —
           from smartwatches and laptops to phones, JBL speakers, chargers and smart lights — so you can shop
           the latest gadgets at fair prices with one trusted team behind every order.
         </p>

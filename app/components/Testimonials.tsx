@@ -5,7 +5,7 @@ const testimonials = [
     name: "Aline Uwase",
     role: "Product designer",
     quote:
-      "My TechFit smartwatch arrived the same day and the store pickup was effortless. GadgetBazar is now my go-to for every new gadget.",
+      "My TechFit smartwatch arrived the same day and the store pickup was effortless. Devicetechmart is now my go-to for every new gadget.",
     initials: "AU",
     color: "from-brand to-brand-dark",
   },
@@ -34,7 +34,7 @@ export default function Testimonials() {
         <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Real reviews</span>
         <h2 className="mt-2 text-3xl font-extrabold tracking-[-0.03em] text-ink md:text-[38px]">Our Customers Says</h2>
         <p className="mt-3 text-[13px] leading-relaxed text-muted">
-          Thousands of gadget lovers trust GadgetBazar for smart devices, honest advice and smooth delivery.
+          Thousands of gadget lovers trust Devicetechmart for smart devices, honest advice and smooth delivery.
         </p>
       </div>
       <div className="grid gap-5 md:grid-cols-3">

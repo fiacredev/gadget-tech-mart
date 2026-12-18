@@ -27,7 +27,7 @@ export default function Footer() {
       <div className="wrapper py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.25fr_0.8fr_0.9fr_1.15fr]">
           <div>
-            <Link href="/" className="flex items-center gap-2.5" aria-label="GadgetBazar home">
+            <Link href="/" className="flex items-center gap-2.5" aria-label="Devicetechmart home">
               <span className="grid size-9 place-items-center rounded-full bg-brand text-white">
                 <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   <path d="M12 3v8" />
@@ -35,16 +35,16 @@ export default function Footer() {
                 </svg>
               </span>
               <span className="text-lg font-extrabold tracking-tight">
-                Gadget<span className="text-brand">Bazar</span>
+                Device<span className="text-brand">techmart</span>
               </span>
             </Link>
             <h2 className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-brand">Contact Us</h2>
             <ul className="mt-3 space-y-2 text-[12px] leading-relaxed text-muted">
-              <li>GadgetBazar Arcade, Kigali</li>
+              <li>Devicetechmart Arcade, Kigali</li>
               <li>Kigali, Rwanda</li>
               <li>
-                <a href="mailto:hello@gadgetbazar.com" className="transition-colors hover:text-brand">
-                  hello@gadgetbazar.com
+                <a href="mailto:hello@devicetechmart.com" className="transition-colors hover:text-brand">
+                  hello@devicetechmart.com
                 </a>
               </li>
               <li>
@@ -133,7 +133,7 @@ export default function Footer() {
 
       <div className="bg-brand text-white">
         <div className="wrapper flex flex-wrap items-center justify-between gap-3 py-4 text-[11px]">
-          <p>© 2026 GadgetBazar. All rights reserved.</p>
+          <p>© 2026 Devicetechmart. All rights reserved.</p>
           <Link href="/privacy" className="transition-colors hover:text-white/80">
             Privacy Policy
           </Link>

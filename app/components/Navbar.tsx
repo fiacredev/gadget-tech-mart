@@ -12,7 +12,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-black/5 bg-white/85 backdrop-blur">
       <div className="wrapper flex h-[72px] items-center justify-between gap-2 sm:gap-4">
-        <Link href="/" className="flex shrink-0 items-center gap-2 sm:gap-2.5" aria-label="GadgetBazar home">
+        <Link href="/" className="flex shrink-0 items-center gap-2 sm:gap-2.5" aria-label="Devicetechmart home">
           <span className="grid size-9 place-items-center rounded-full bg-brand text-white shadow-[0_8px_18px_-8px_var(--color-brand)]">
             <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
               <path d="M12 3v8" />
@@ -20,7 +20,7 @@ export default function Navbar() {
             </svg>
           </span>
           <span className="text-base font-extrabold tracking-tight text-ink sm:text-lg">
-            Gadget<span className="text-brand">Bazar</span>
+            Device<span className="text-brand">techmart</span>
           </span>
         </Link>
         <Suspense fallback={<nav aria-label="Main" className="hidden gap-7 text-[13px] md:flex" />}>

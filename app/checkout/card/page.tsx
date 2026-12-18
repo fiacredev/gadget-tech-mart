@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import Breadcrumb from "../../components/BreadCrumb";
 import CheckoutCardPage from "../../components/CheckoutCardPage";
 
-export const metadata = { title: "Card payment | GadgetBazar" };
+export const metadata = { title: "Card payment | Devicetechmart" };
 
 export default function CardPaymentPage() {
   return (

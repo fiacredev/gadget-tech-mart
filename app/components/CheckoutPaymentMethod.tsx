@@ -38,7 +38,7 @@ const METHOD_COPY: Record<
     subtitle: "Continue to Flutterwave's secure card page",
     bullets: [
       "Use a debit or credit card. Your bank may ask for a 3-D Secure check.",
-      "You'll enter your card number, expiry date and CVV on Flutterwave's secure page. GadgetBazar never sees or stores your full card number or CVV.",
+      "You'll enter your card number, expiry date and CVV on Flutterwave's secure page. Devicetechmart never sees or stores your full card number or CVV.",
       "You'll be brought back to your order once the payment is complete.",
     ],
   },
@@ -223,7 +223,7 @@ export default function CheckoutPaymentMethod({
             <p className="flex items-start gap-2 text-[10px] leading-relaxed text-muted">
               <LockIcon className="mt-0.5 size-3.5 shrink-0 text-green-700" />
               <span>
-                You are leaving GadgetBazar for Flutterwave&apos;s secure payment page.
+                You are leaving Devicetechmart for Flutterwave&apos;s secure payment page.
               </span>
             </p>
             <button
