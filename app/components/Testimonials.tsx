@@ -18,11 +18,11 @@ const testimonials = [
     color: "from-[#5fc3f3] to-[#2b8fc9]",
   },
   {
-    name: "Diane Mukamana",
-    role: "Student",
+    name: "Uwimpuhwe Fiacre",
+    role: "Student and software engineer",
     quote:
       "I picked up my laptop and charger in one simple order at Store G-01. Fast, transparent and great prices.",
-    initials: "DM",
+    initials: "UF",
     color: "from-[#2d6f96] to-[#123b55]",
   },
 ];
