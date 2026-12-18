@@ -8,7 +8,7 @@ import Footer from "./components/Footer";
 
 const urbanist = Urbanist({ subsets: ["latin"], variable: "--font-urbanist" });
 
-const siteUrl = "https://gadgetbazar.fiacrejr.tech";
+const siteUrl = "https://devicetechmart.fiacrejr.tech";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

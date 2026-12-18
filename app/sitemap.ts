@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://gadgetbazar.fiacrejr.tech";
+const siteUrl = "https://devicetechmart.fiacrejr.tech";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
